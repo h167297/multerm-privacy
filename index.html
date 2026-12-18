@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MulTerm 隐私政策</title>
+<style>
+  :root { color-scheme: light; }
+  body {
+    margin: 0; padding: 32px 16px 64px;
+    font-family: "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif;
+    font-size: 16px; line-height: 1.75; color: #1f2933; background: #f4f6f8;
+  }
+  main {
+    max-width: 860px; margin: 0 auto; background: #fff;
+    border-radius: 10px; padding: 40px 44px;
+    box-shadow: 0 2px 14px rgba(15, 23, 42, .08);
+  }
+  h1 { font-size: 28px; margin: 0 0 4px; color: #102a43; }
+  .meta { color: #52606d; font-size: 14px; margin: 0 0 24px; }
+  .meta div { margin: 2px 0; }
+  .summary {
+    background: #eef6ff; border-left: 4px solid #2b6cb0;
+    padding: 12px 16px; border-radius: 4px; margin: 20px 0 8px;
+  }
+  h2 {
+    font-size: 20px; margin: 32px 0 10px; padding-bottom: 6px;
+    border-bottom: 1px solid #e4e7eb; color: #102a43;
+  }
+  ul { padding-left: 22px; }
+  li { margin: 4px 0; }
+  code {
+    font-family: Consolas, "Cascadia Mono", monospace; font-size: 14px;
+    background: #f0f4f8; padding: 1px 5px; border-radius: 4px;
+    word-break: break-all;
+  }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 15px; }
+  th, td { border: 1px solid #d9e2ec; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #f0f4f8; white-space: nowrap; }
+  .placeholder { color: #c53030; font-weight: 600; }
+  footer { margin-top: 40px; color: #7b8794; font-size: 13px; }
+  @media (max-width: 640px) {
+    main { padding: 24px 18px; }
+    table { display: block; overflow-x: auto; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>MulTerm 隐私政策</h1>
+  <div class="meta">
+    <div>生效日期：2026 年 12 月 18 日</div>
+    <div>适用产品：MulTerm（多路终端仿真器）Windows 桌面版（含微软商店 MSIX 分发版本）</div>
+    <div>开发者：贺宁（以下称“我们”或“开发者”）</div>
+    <div>联系方式：<span class="placeholder">h167297@qq.com</span></div>
+  </div>
+
+  <div class="summary">
+    本隐私政策说明 MulTerm 如何对待你的信息。简要结论：<strong>MulTerm 是一款本地运行的终端工具，不收集、不上传、不出售你的任何个人信息，没有遥测、没有广告、没有账号系统、没有自动更新。</strong>
+  </div>
+
+  <h2>一、我们不收集的信息</h2>
+  <p>MulTerm 不会收集或向开发者或任何第三方传输以下信息：</p>
+  <ul>
+    <li>个人身份信息（姓名、电话、地址、身份证件等）；</li>
+    <li>账号与登录凭据（本软件没有账号系统）；</li>
+    <li>设备标识符、广告标识符、崩溃报告、使用统计或遥测数据；</li>
+    <li>你连接的服务器地址、用户名、口令、命令历史、终端内容；</li>
+    <li>位置信息、通讯录、照片或其他个人文件。</li>
+  </ul>
+  <p>程序内不包含任何分析 SDK、广告 SDK、崩溃上报 SDK 或自动更新组件。</p>
+
+  <h2>二、仅保存在你本机的数据</h2>
+  <p>MulTerm 的全部数据都只保存在你自己的电脑上，由你控制：</p>
+  <table>
+    <thead>
+      <tr><th>数据类型</th><th>保存位置</th><th>说明</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>会话配置（主机、端口、用户名、协议、终端选项、主机指纹、已保存的口令）</td>
+        <td><code>文档\MulTerm文件\会话\</code>（XML 文件，可自选目录）</td>
+        <td>由你主动保存。口令经可逆加密编码后写入会话文件，不等同于专业密码保险箱，请妥善保管会话文件</td>
+      </tr>
+      <tr>
+        <td>全局配置、按钮条、广播组、草稿、广播记录</td>
+        <td><code>文档\MulTerm文件\</code> 下的 XML / 数据文件</td>
+        <td>记录你的界面与常用设置</td>
+      </tr>
+      <tr>
+        <td>自定义精灵屏保主题</td>
+        <td><code>文档\MulTerm文件\屏保主题\</code></td>
+        <td>由你自行放置，程序只读取</td>
+      </tr>
+      <tr>
+        <td>诊断日志、会话日志</td>
+        <td>未打包版：<code>%LOCALAPPDATA%\MulTerm\logs\</code><br>商店/MSIX 版：<code>%LOCALAPPDATA%\Packages\&lt;包族名&gt;\LocalState\logs\</code></td>
+        <td>诊断日志在启动与连接时自动记录；会话日志需你手动开始记录</td>
+      </tr>
+      <tr>
+        <td>临时文件（使用手册 CHM 等）</td>
+        <td>系统临时目录 <code>%TEMP%</code></td>
+        <td>仅用于打开帮助等临时用途</td>
+      </tr>
+    </tbody>
+  </table>
+  <ul>
+    <li>卸载微软商店/MSIX 版时，<code>LocalState</code> 中的日志等包内数据随包被系统删除；<code>文档\MulTerm文件\</code> 下的会话与配置属于用户数据，<strong>不会</strong>被自动删除，需要你手动删除。</li>
+    <li>程序读取系统注册表中的串口设备列表（<code>HARDWARE\DEVICEMAP\SERIALCOMM</code>，只读），用于在界面中列出可用串口；不写入注册表。</li>
+  </ul>
+
+  <h2>三、网络通信</h2>
+  <p>MulTerm 的网络功能只在你主动发起连接时工作：</p>
+  <ul>
+    <li>当你打开 SSH / Telnet / TCP / UDP / SFTP / FTP 会话、建立 SSH 隧道或执行文件传输时，程序直接连接<strong>你指定的主机与端口</strong>（或你指定的 SSH 跳转/隧道对端），数据不经过开发者的服务器；</li>
+    <li>连接内容仅在你与对端设备之间传输，开发者无法访问、记录或存储；</li>
+    <li>程序不会在后台自动连接任何开发者服务器，也不进行任何形式的统计上报。</li>
+  </ul>
+
+  <h2>四、系统权限与用途</h2>
+  <p>为完成终端功能，MulTerm 需要以完整信任（runFullTrust）运行，用于：</p>
+  <ul>
+    <li>启动并交互本地 Shell（cmd、PowerShell、WSL）及你主动选择运行的脚本、外部编辑器、系统压缩工具；</li>
+    <li>打开本机 COM 串口（普通用户权限，不安装驱动）；</li>
+    <li>读写你选择的本地文件（会话配置、SFTP/FTP/Xmodem/Zmodem 传输文件）；</li>
+    <li>在本机与网络端点之间建立加密通信（基于静态链接的 libssh2，密码学由 Windows CNG 提供）。</li>
+  </ul>
+  <p>以上权限只用于实现对应功能，不用于收集或上传你的信息。</p>
+
+  <h2>五、第三方组件</h2>
+  <ul>
+    <li><strong>libssh2</strong>（BSD-3-Clause 许可）：随程序静态链接的 SSH2 传输库，仅在你的电脑上处理你发起的 SSH 连接，不包含数据收集或上报逻辑。其版权与许可声明见程序内「帮助 → 第三方组件许可」及随包 <code>THIRD-PARTY-NOTICES.md</code>。</li>
+    <li>操作系统提供的组件（ConPTY、Direct2D、DirectWrite、Windows CNG、凭据对话框、HTML Help 阅读器 <code>hh.exe</code> 等）由 Windows 提供，其使用受微软相应条款约束。</li>
+    <li>程序不分发第三方精灵屏保主题；若你自行放置第三方主题文件，其由你自行获取并遵守其各自许可，程序仅在本机读取。</li>
+  </ul>
+
+  <h2>六、数据安全与你的选择</h2>
+  <ul>
+    <li>你本机上的会话文件、日志等均由 Windows 的账户与文件权限保护；请妥善保管设备与会话文件，尤其是保存了口令的会话文件。</li>
+    <li>你可以随时在程序内删除会话文件、日志文件，或直接删除 <code>文档\MulTerm文件\</code> 与日志目录来清除本机数据。</li>
+    <li>使用诊断/会话日志功能前请知悉：日志可能包含连接地址、终端输出等敏感信息，分享前请自行检查。</li>
+  </ul>
+
+  <h2>七、未成年人保护</h2>
+  <p>MulTerm 是面向开发者与运维人员的通用工具，不针对未成年人设计，也不会有意收集未成年人的任何信息（实际上不收集任何人的信息）。</p>
+
+  <h2>八、本政策的变更</h2>
+  <p>如本政策发生变更，我们会更新本页面的生效日期；涉及重大变更时，会在产品页面或本页面显著位置说明。继续使用更新后的产品即表示你接受更新后的政策。</p>
+
+  <h2>九、联系我们</h2>
+  <p>如对本隐私政策或 MulTerm 的隐私实践有疑问，请联系：</p>
+  <ul>
+    <li>邮箱：<span class="placeholder">h167297@qq.com</span></li>
+  </ul>
+
+  <footer>MulTerm 隐私政策 · 生效日期 2026 年 12 月 18 日</footer>
+</main>
+</body>
+</html>
